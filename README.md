@@ -7,5 +7,4 @@ I enjoy building systems and solutions for real-world problems. I prioritize con
 - Frontend: HTML, CSS, Tailwind-CSS, shadcn/ui, React.js
 - Backend: Express.js
 - Databases: PostgreSQL, MongoDB
-- Libraries: pandas, 
 - Other: GIT, JWT Auth, WebSockets, Firebase Auth, Server-Sent Events
